@@ -1,0 +1,23 @@
+model_name: "FusDRM_m5C
+train_file: 'D:\scientific_research\my_paper2\paper2_code\data\data-coded\m5c-train.pkl'
+test_file: 'D:\scientific_research\my_paper2\paper2_code\data\data-coded\m5c-test.pkl'
+
+
+# 模型超参数
+in_channels: 48
+seqlen: 41
+input_num: 3
+
+
+# 训练超参数
+train_mode: 'CV_result'
+epoch: 300
+seed: 42
+monitor: "valid_S"
+optimizer: "AdamW"
+patience: 100
+batchsize: 64
+lr: !!float 1e-4
+focal_loss: false
+alpha: 0.91
+gamma: 2

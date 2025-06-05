@@ -1,0 +1,8 @@
+pandas==2.1.1
+numpy~=1.24.1
+scikit-learn~=1.5.1
+multimethod~=1.12
+gensim~=4.3.3
+lightning~=2.4.0
+torchmetrics~=0.10.3
+pyyaml>=6.0
